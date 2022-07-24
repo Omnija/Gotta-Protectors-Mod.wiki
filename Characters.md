@@ -22,10 +22,10 @@
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
-| Red | Oni | Claw |--- |
+| Red | Oni | Claw | ![image](https://user-images.githubusercontent.com/5616878/180648031-e1e08a2a-c3a3-486e-84e6-5f4e466b1f28.png) |
 | Blue | --- | --- |--- |
-| Pink | Kunoichi | Kunai |--- |
-| Green | Hoodless | Sai |--- |
+| Pink | Kunoichi | Kunai | ![image](https://user-images.githubusercontent.com/5616878/180648040-dec0d16b-0d95-44cf-a9ba-c7ea307a77fc.png) |
+| Green | Hoodless | Sai | ![image](https://user-images.githubusercontent.com/5616878/180648087-6d396795-90bb-4da7-80a5-32c45c8652f4.png) |
 
 # Mage
 
