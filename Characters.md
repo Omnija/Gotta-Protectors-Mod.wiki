@@ -42,8 +42,8 @@
 | --- | --- | --- |--- |
 | Red | --- | --- |--- |
 | Blue | --- | --- |--- |
-| Pink | Prince | Saber |--- |
-| Green | Crusader | Mace |--- |
+| Pink | Prince | Saber | ![image](https://user-images.githubusercontent.com/5616878/180648442-3ae12df8-aeea-4c77-a866-2152cbeb26e4.png) |
+| Green | Crusader | Mace | ![image](https://user-images.githubusercontent.com/5616878/180648502-2c2a7805-a5ee-4639-9074-8ece6d802e86.png) |
 
 # Archer
 
