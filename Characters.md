@@ -5,7 +5,7 @@
 | --- | --- | --- |--- |
 | Red | --- | --- |--- |
 | Blue | --- | --- |--- |
-| Pink | Blacksmith | Hammer |--- |
+| Pink | Oracle | Hammer | ![image](https://user-images.githubusercontent.com/5616878/180647647-09561fac-df25-4be7-bef4-0db6ffd8134b.png) |
 | Green | --- | --- |--- |
 
 
@@ -14,18 +14,18 @@
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
 | Red | --- | --- |--- |
-| Blue | --- | --- |--- |
-| Pink | --- | --- |--- |
-| Green | --- | --- |--- |
+| Blue | --- | Trident |--- |
+| Pink | --- | Pike |--- |
+| Green | --- | Halberd |--- |
 
 # Ninja
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
-| Red | --- | --- |--- |
+| Red | Oni | Claw |--- |
 | Blue | --- | --- |--- |
-| Pink | --- | --- |--- |
-| Green | --- | --- |--- |
+| Pink | Kunoichi | Kunai |--- |
+| Green | Hoodless | Sai |--- |
 
 # Mage
 
