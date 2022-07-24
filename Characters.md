@@ -5,7 +5,7 @@
 | --- | --- | --- |--- |
 | Red | --- | --- |--- |
 | Blue | --- | --- |--- |
-| Pink | Oracle | Hammer | ![image](https://user-images.githubusercontent.com/5616878/180647647-09561fac-df25-4be7-bef4-0db6ffd8134b.png) |
+| Pink | Oracle | Hammer | ![image](https://user-images.githubusercontent.com/5616878/180658422-7249514c-95ef-4468-8f95-9f3f3dec0ec5.png) |
 | Green | --- | --- |--- |
 
 
