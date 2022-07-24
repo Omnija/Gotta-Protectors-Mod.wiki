@@ -32,9 +32,9 @@
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
 | Red | --- | --- |--- |
-| Blue | Wizard | Water |--- |
-| Pink | Hood | Air |--- |
-| Green | Sakkat | Earth |--- |
+| Blue | Wizard | Crystal | ![image](https://user-images.githubusercontent.com/5616878/180648178-10232dce-335b-4251-8a77-c5f3acd844a9.png) |
+| Pink | Hood | Tree | ![image](https://user-images.githubusercontent.com/5616878/180648275-6c81a922-204b-4689-95e2-405b9c558437.png) |
+| Green | Sakkat | Shovel | ![image](https://user-images.githubusercontent.com/5616878/180648374-7b318b88-d59a-4c5d-befb-bca3b8e1e0f1.png) |
 
 # Old Guy
 
