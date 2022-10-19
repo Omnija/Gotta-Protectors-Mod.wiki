@@ -4,7 +4,7 @@
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
 | Red | --- | --- |--- |
-| Blue | --- | --- |--- |
+| Blue | Shovel Knight | Shovel | ![Gotta Protectors - Custom Characters](https://user-images.githubusercontent.com/5616878/196678177-56036808-d2a0-4885-b1fc-eb68618b2e2a.png) |
 | Pink | Oracle | Hammer | ![image](https://user-images.githubusercontent.com/5616878/180658422-7249514c-95ef-4468-8f95-9f3f3dec0ec5.png) |
 | Green | --- | --- |--- |
 
