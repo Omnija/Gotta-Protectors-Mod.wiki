@@ -1,5 +1,5 @@
 
-# Fighter
+# Fighter ♂️ 
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
@@ -9,7 +9,7 @@
 | Green | --- | --- |--- |
 
 
-# Amazon
+# Amazon ♀ 
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
@@ -18,7 +18,7 @@
 | Pink | --- | Pike | ![image](https://user-images.githubusercontent.com/5616878/180647830-647da61a-d58d-4fdb-92db-548a25bc3897.png)|
 | Green | --- | Halberd | ![image](https://user-images.githubusercontent.com/5616878/180647872-b76cb628-18f2-42b2-a4d1-57f664013b1b.png)|
 
-# Ninja
+# Ninja ♂️ 
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
@@ -27,7 +27,7 @@
 | Pink | Kunoichi ♀ | Kunai | ![image](https://user-images.githubusercontent.com/5616878/180648040-dec0d16b-0d95-44cf-a9ba-c7ea307a77fc.png) |
 | Green | Hoodless | Sai | ![image](https://user-images.githubusercontent.com/5616878/180648087-6d396795-90bb-4da7-80a5-32c45c8652f4.png) |
 
-# Mage
+# Mage ♀ 
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
@@ -36,7 +36,7 @@
 | Pink | Hood | Tree | ![image](https://user-images.githubusercontent.com/5616878/180648275-6c81a922-204b-4689-95e2-405b9c558437.png) |
 | Green | Sakkat | Shovel | ![image](https://user-images.githubusercontent.com/5616878/180648374-7b318b88-d59a-4c5d-befb-bca3b8e1e0f1.png) |
 
-# Old Guy
+# Old Guy ♂️ 
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
@@ -45,7 +45,7 @@
 | Pink | Prince ♀ | Saber | ![image](https://user-images.githubusercontent.com/5616878/180648442-3ae12df8-aeea-4c77-a866-2152cbeb26e4.png) |
 | Green | Crusader | Mace | ![image](https://user-images.githubusercontent.com/5616878/180648502-2c2a7805-a5ee-4639-9074-8ece6d802e86.png) |
 
-# Archer
+# Archer ♀ 
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
