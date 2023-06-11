@@ -40,7 +40,7 @@
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
-| Red | King | Scepter |--- |
+| Red | King | Scepter |![Gotta Protectors - Custom Characters](https://github.com/Omnija/Gotta-Protectors-Mod/assets/5616878/6387be26-9a8f-4e17-8fc7-d40b4003c31f) |
 | Blue | --- | --- |--- |
 | Pink | Prince ♀ | Saber | ![image](https://user-images.githubusercontent.com/5616878/180648442-3ae12df8-aeea-4c77-a866-2152cbeb26e4.png) |
 | Green | Crusader | Mace | ![image](https://user-images.githubusercontent.com/5616878/180648502-2c2a7805-a5ee-4639-9074-8ece6d802e86.png) |
