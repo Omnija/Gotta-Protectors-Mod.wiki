@@ -49,7 +49,8 @@
 
 | Colour | Head | Weapon  | Image |
 | --- | --- | --- |--- |
-| Red | --- | --- |--- |
+| Red | She-wolf | Crossbow | ![Gotta Protectors - Custom Characters](https://github.com/Omnija/Gotta-Protectors-Mod/assets/5616878/3a470392-9fc1-4f26-b5ef-ed6740318ae8) |
 | Blue | --- | --- |--- |
 | Pink | --- | --- |--- |
 | Green | --- | --- |--- |
+
